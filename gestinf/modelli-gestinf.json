@@ -1,0 +1,16 @@
+{
+  "_nota": "Codice tecnico Gestinf -> modello del configuratore. Fonte: tabella TL (listino) di Gestinf.mdb, dove ogni codice porta il nome commerciale (es. 400-5V = Mod.Nebraska). Verificato a vista contro i disegni degli ordini.",
+  "_senza_codice": "Modelli del configuratore che nel listino Gestinf non hanno un nome: catania, country, manchester, philadelphia, pienza, pisa, puglia, ragusa. Il codice va chiesto alla fabbrica.",
+  "_senza_render": "Codici con nome ma senza GLB: 100 America, 100-C Piccadilly, 100-3B1 Arizzona, 400 California, 400-3V Florida, 400-C15V Queen, 700 New Jersey, 700-2B Georgia, 100-4B Indiana, BASE3B Firenze, BASESTCS Alessandria, BASESTCS-1V Vercelli, 300GR La Spezia, 300GRB Laguna.",
+  "modelli": {
+    "100STC1V": "alaska", "600-2B": "barletta", "700-C9V": "cambridge", "BASESTC1V": "campania",
+    "100-C3B": "canterbury", "600SG": "carrara", "600-3V": "cortina", "BASESTC2BL": "emilia",
+    "800": "enna", "200FL": "faenza", "600-6V": "genova", "600": "imperia", "200FL4B": "latina",
+    "400-C": "liverpool", "100-C3B1": "london", "700-3V": "luisiana", "200": "mantova",
+    "400-5V": "nebraska", "100STC": "nevada", "100-CSTC": "newengland", "700-6V": "newyork",
+    "700-C2B": "oldcity", "700-C": "oxford", "300-3V": "pausania", "BASE4B": "piacenza",
+    "200FL6B": "roma", "600GR": "savona", "BASESTC2V": "sicilia", "BASE": "siena",
+    "400-C5V": "tamigi", "300-5V": "taormina", "700-C3V": "timesquare", "BASESTC": "toscana",
+    "300": "venezia", "100-3B": "virginia", "100-C4B": "windsor"
+  }
+}
